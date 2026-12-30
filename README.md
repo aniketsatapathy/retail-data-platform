@@ -64,8 +64,8 @@ flowchart LR
 You need Python 3.12, PostgreSQL 16 or later, and Git. Commands are for Windows PowerShell.
 
 ```powershell
-git clone <repository-url>
-cd <repository-folder>
+git clone https://github.com/aniketsatapathy/retail-data-platform.git
+cd retail-data-platform
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
