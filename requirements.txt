@@ -1,0 +1,17 @@
+# Data handling
+pandas==2.3.3
+numpy==2.2.6
+matplotlib==3.10.7
+
+# Database access
+SQLAlchemy==2.0.44
+psycopg[binary]==3.3.11
+
+# Configuration (reads the .env file)
+python-dotenv==1.2.1
+
+# Testing
+pytest==9.0.1
+
+# Lets VS Code run notebooks inside this virtual environment
+ipykernel==7.1.0

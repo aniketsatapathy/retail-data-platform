@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Virtual environment (rebuilt from requirements.txt)
+.venv/
+
+# Data (downloaded from Kaggle by each user, not redistributed)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Generated files
+logs/*
+!logs/.gitkeep
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editor and system files
+.vscode/
+Thumbs.db
+
+# Tableau autosave files
+*.twbr
